@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 200px);
+  gap: 10px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10rem 20px;
+}
+.card {
+  background-color: #57d8a7;
+  border: 4px solid rgb(36, 231, 36);
+  border-radius: 10px;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.a {
+  grid-column: 1/2;
+  grid-row: 1/2;
+}
+
+.b {
+  grid-column: 2/3;
+  grid-row: 1/2;
+}
+
+.c {
+  grid-column: 1/2;
+  grid-row: 2/3;
+}
+
+.d {
+  grid-column: 2/3;
+  grid-row: 2/3;
+}
